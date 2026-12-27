@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:172554,55:4F46E5,100:06B6D4&height=180&section=header&text=html2video&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Turn%20Web%20Animations%20Into%20Video&descAlignY=60&descSize=16" alt="html2video banner" width="100%" />
+  <img src="docs/banner.svg" alt="html2video banner" width="100%" />
 </p>
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3D?style=for-the-badge&logo=python&logoColor=white&color=3776AB" alt="Python" />
